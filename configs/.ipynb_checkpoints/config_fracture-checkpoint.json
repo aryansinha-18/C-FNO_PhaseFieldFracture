@@ -1,0 +1,29 @@
+{
+    "which_example": "fracture",
+    "arch":{"n_layers": 4,
+            "width": 64,
+            "modes": [
+                16,
+                16
+            ],
+            "hidden_dim": 64,
+            "use_conv": true,
+            "conv_filters": [
+                3,
+                5
+            ],
+            "padding": 8,
+            "include_grid": true,
+            "is_time": true},
+    "lr": 0.0001,
+    "batch_size": 32,
+    "weight_decay": 0.01,
+    "scheduler_step": 10,
+    "scheduler_gamma": 0.5,
+    "epochs": 100,
+    "time_steps": 51,
+    "dt": 1,
+    "num_samples": 175,
+    "time_input": 1,
+    "allowed": "all"
+}
